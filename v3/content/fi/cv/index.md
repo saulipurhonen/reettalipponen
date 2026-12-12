@@ -41,6 +41,8 @@ sections:
   - sectionTitle: Yksityisnäyttelyt
     entries:
       - date: '2026'
+        content: 'Havaintoja, Galleria Pihatto, Lappeenranta'
+      - date: '2026'
         content: 'Born to be Vino, Galleria HOI SIE, Lappeenranta'
       - date: '2024'
         content: 'Materiaalirakkaus, Taidekeskus Itä, Lappeenranta'
@@ -98,8 +100,6 @@ sections:
         content: 'Point of view, Kevätkumpu-kulttuurifestivaali, Outokumpu'
   - sectionTitle: Tulevat näyttelyt
     entries:
-      - date: '2026'
-        content: 'Havaintoja, Galleria Pihatto, Lappeenranta'
       - date: '2027'
         content: 'Välissä (yhteisnäyttely), Villa Suruton, Savonlinna'
       - date: '2027'
@@ -140,12 +140,12 @@ sections:
         content: 'Metsän peitto, LastenPop-kulttuuritapahtuma, Joensuu'
   - sectionTitle: Luottamustoimet
     entries:
+      - date: 2024-2025
+        content: 'Kaakon taide, hallitus'
       - date: 2023-2025
         content: 'Etelä-Karjalan Taiteilijaseura, hallitus'
       - date: 2022-2023
         content: 'Popkatu-yhdistys Ry, hallitus'
-      - date: 2024-2025
-        content: 'Kaakon taide, hallitus'
       - date: 2016-2018
         content: 'Fiktio Ry, hallitus'
   - sectionTitle: Jäsenyydet
