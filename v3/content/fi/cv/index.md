@@ -100,7 +100,7 @@ sections:
         content: 'Makujen sinfonia -tilateos, ammattiopisto Outokumpu, Outokumpu'
       - date: '2009'
         content: 'Istuvat lehmät -muraali (yhteistyö), Aution tila, Outokumpu'
-  - sectionTitle: Yhteisötaideteokset
+  - sectionTitle: Yhteisötaide
     entries:
       - date: '2026'
         content: 'Kompassi, Sammontalon piha-alue, Lappeenranta'
