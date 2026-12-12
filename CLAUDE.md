@@ -10,7 +10,8 @@ Reetta Purhosen portfoliosivusto, https://reettapurhonen.art
 1. Reetta kertoo, mitä haluaa muuttaa, ja liittää tarvittavat kuvat.
 2. Claude hakee tuoreen `main`-haaran ja tekee muutoksen uuteen haaraan.
 3. Claude näyttää Reetalle muutoksen ennen PR:ää.
-4. Claude avaa PR:n ja kuvaa muutoksen suomeksi, selkokielellä.
+4. Claude avaa PR:n, kuvaa muutoksen suomeksi ja selkokielellä ja pyytää
+   aina käyttäjää `saulipurhonen` katselmoijaksi.
 5. Omistaja tarkistaa, hyväksyy ja mergeää.
 
 **Claude ei koskaan pushaa `main`-haaraan eikä mergeä.** Merge julkaisee
