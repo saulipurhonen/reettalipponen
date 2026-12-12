@@ -103,6 +103,8 @@ sections:
   - sectionTitle: Yhteisötaide
     entries:
       - date: '2026'
+        content: 'Yhtä (Liikkuva savipaja -kulttuuritupsahdus), Lappeenranta'
+      - date: '2026'
         content: 'Kompassi, Sammontalon piha-alue, Lappeenranta'
       - date: '2022'
         content: 'Värit, Pohjoinen rantapuisto, Joensuu'
