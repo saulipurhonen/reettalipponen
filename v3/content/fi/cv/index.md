@@ -143,14 +143,14 @@ sections:
       - date: 2024-2025
         content: 'Kaakon taide, hallitus'
       - date: 2023-2025
-        content: 'Etelä-Karjalan taiteilijaseura, hallitus'
+        content: 'Etelä-Karjalan Taiteilijaseura, hallitus'
       - date: 2022-2023
         content: 'Popkatu-yhdistys ry, hallitus'
       - date: 2016-2018
         content: 'Fiktio ry, hallitus'
   - sectionTitle: Jäsenyydet
     entries:
-      - content: Etelä-Karjalan taiteilijaseura
+      - content: Etelä-Karjalan Taiteilijaseura
       - content: Musta Lista -kollektiivi
 ---
 
